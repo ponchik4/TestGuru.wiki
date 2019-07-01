@@ -1,1 +1,1 @@
-![relations](https://drive.google.com/file/d/1TXSTOCSeGbY8tEkXUe8MtWxsE8aPApO-/view?usp=sharing)
+![relations](https://github.com/ponchik4/TestGuru/blob/master/TestGuru/app/img/TestGuru.jpg)
