@@ -1,1 +1,1 @@
-![relations](https://github.com/ponchik4/TestGuru/blob/master/TestGuru/app/img/TestGuru.png)
+![relations](https://github.com/ponchik4/TestGuru/blob/61f6e10048ebdb1381a491af44be03786f56b3f1/TestGuru/app/img/TestGuru.png)
